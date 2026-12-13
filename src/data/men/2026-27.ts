@@ -17,7 +17,12 @@ type Data = Record<RoundName, Match[]>;
 const data: Data = {
     Finale: getRound(teams, []),
     Halbfinale: getRound(teams, []),
-    Viertelfinale: getRound(teams, []),
+    Viertelfinale: getRound(teams, [
+        { home: 'FCA', away: 'FCB' },
+        { home: 'D98', away: 'RBL' },
+        { home: 'KIE', away: 'VfB' },
+        { home: 'SGE', away: 'SCF' },
+    ]),
     Achtelfinale: getRound(teams, [
         {home: 'VfB', away: 'DRE', date: '2026-12-01T17:00Z', result: '2:1', identifier: 1 },
         {home: 'KIE', away: 'KÖL', date: '2026-12-01T17:00Z', result: '5:2', identifier: 1 },
