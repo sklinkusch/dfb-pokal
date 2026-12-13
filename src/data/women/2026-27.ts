@@ -61,7 +61,12 @@ const data: Data = {
         { home: 'FCB', away: 'B04', date: '2026-11-01T14:00Z', result: '1:0', identifier: 1 },
         { home: 'WOB', away: 'HOF', date: '2026-11-02T17:00Z', result: '8:0', identifier: 1 },
     ]),
-    Viertelfinale: getRound(teams, []),
+    Viertelfinale: getRound(teams, [
+        { home: 'FCU', away: 'KÖL' },
+        { home: 'FCB', away: 'SCF' },
+        { home: 'WOB', away: 'SVW' },
+        { home: 'VfB', away: 'SGE' },
+    ]),
     Halbfinale: getRound(teams, []),
     Finale: getRound(teams, []),
 };
